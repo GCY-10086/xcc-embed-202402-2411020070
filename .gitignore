@@ -1,0 +1,13 @@
+# STM32CubeMX 编译输出
+/Debug/
+/Release/
+*.bin
+*.elf
+*.hex
+
+# HAL驱动库（重点！不要提交Drivers）
+Drivers/
+
+# CubeMX生成的临时文件
+*.ioc.backup
+.STM32CubeMX/

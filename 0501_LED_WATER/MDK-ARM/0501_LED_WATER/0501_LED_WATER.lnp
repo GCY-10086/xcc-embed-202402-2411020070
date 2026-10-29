@@ -1,0 +1,24 @@
+--cpu Cortex-M4.fp
+"0501_led_water\startup_stm32f407xx.o"
+"0501_led_water\main.o"
+"0501_led_water\gpio.o"
+"0501_led_water\stm32f4xx_it.o"
+"0501_led_water\stm32f4xx_hal_msp.o"
+"0501_led_water\stm32f4xx_hal_rcc.o"
+"0501_led_water\stm32f4xx_hal_rcc_ex.o"
+"0501_led_water\stm32f4xx_hal_flash.o"
+"0501_led_water\stm32f4xx_hal_flash_ex.o"
+"0501_led_water\stm32f4xx_hal_flash_ramfunc.o"
+"0501_led_water\stm32f4xx_hal_gpio.o"
+"0501_led_water\stm32f4xx_hal_dma_ex.o"
+"0501_led_water\stm32f4xx_hal_dma.o"
+"0501_led_water\stm32f4xx_hal_pwr.o"
+"0501_led_water\stm32f4xx_hal_pwr_ex.o"
+"0501_led_water\stm32f4xx_hal_cortex.o"
+"0501_led_water\stm32f4xx_hal.o"
+"0501_led_water\stm32f4xx_hal_exti.o"
+"0501_led_water\system_stm32f4xx.o"
+--strict --scatter "0501_LED_WATER\0501_LED_WATER.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "0501_LED_WATER.map" -o 0501_LED_WATER\0501_LED_WATER.axf
